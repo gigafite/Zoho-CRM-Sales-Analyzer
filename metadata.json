@@ -1,0 +1,5 @@
+{
+  "name": "Sales Performance Analyzer",
+  "description": "Internal analytics dashboard integrating with Zoho CRM to track sales performance, working-day pace, and revenue attribution.",
+  "requestFramePermissions": []
+}
